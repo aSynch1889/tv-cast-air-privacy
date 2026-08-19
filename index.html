@@ -1,24 +1,298 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy & Terms of Service - TV Cast Air</title>
-    <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem; color: #333; line-height: 1.6; }
-        h1 { color: #0a84ff; }
-        h2 { border-bottom: 1px solid #eee; padding-bottom: 0.5rem; margin-top: 2rem; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy and Terms of Service for TV Cast Air." />
+  <title>TV Cast Air — Privacy Policy &amp; Terms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-0: #07071a;
+      --bg-1: #12143a;
+      --card: rgba(255, 255, 255, 0.06);
+      --card-border: rgba(255, 255, 255, 0.12);
+      --text: #f4f6ff;
+      --muted: rgba(244, 246, 255, 0.68);
+      --faint: rgba(244, 246, 255, 0.42);
+      --accent: #5b8cff;
+      --accent-2: #9b6bff;
+      --gold: #ffb020;
+      --radius: 22px;
+      --shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg-0: #f3f5ff;
+        --bg-1: #e4e9ff;
+        --card: rgba(255, 255, 255, 0.72);
+        --card-border: rgba(20, 24, 60, 0.08);
+        --text: #12142a;
+        --muted: rgba(18, 20, 42, 0.68);
+        --faint: rgba(18, 20, 42, 0.42);
+        --shadow: 0 24px 60px rgba(50, 70, 160, 0.12);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      min-height: 100vh;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(900px 500px at 10% -10%, rgba(91, 140, 255, 0.35), transparent 55%),
+        radial-gradient(800px 480px at 110% 0%, rgba(155, 107, 255, 0.32), transparent 50%),
+        radial-gradient(700px 400px at 50% 120%, rgba(255, 176, 32, 0.12), transparent 50%),
+        linear-gradient(160deg, var(--bg-0), var(--bg-1) 55%, var(--bg-0));
+      line-height: 1.65;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 72px; }
+
+    header.hero {
+      position: relative;
+      overflow: hidden;
+      padding: 36px 36px 32px;
+      border-radius: 28px;
+      border: 1px solid var(--card-border);
+      background: linear-gradient(135deg, rgba(91, 140, 255, 0.18), rgba(155, 107, 255, 0.12) 45%, rgba(255, 255, 255, 0.04));
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .logo {
+      width: 52px; height: 52px;
+      border-radius: 16px;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, #5b8cff, #9b6bff);
+      box-shadow: 0 10px 24px rgba(91, 140, 255, 0.4);
+      font-size: 24px;
+    }
+    .brand-name { font-weight: 800; letter-spacing: -0.03em; font-size: 1.05rem; }
+    .brand-sub { font-size: 0.78rem; color: var(--faint); }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      letter-spacing: -0.04em;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+    .lede { color: var(--muted); max-width: 640px; font-size: 1.02rem; }
+
+    .meta {
+      display: flex; flex-wrap: wrap; gap: 10px;
+      margin-top: 22px;
+    }
+    .chip {
+      font-size: 0.78rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--card-border);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--muted);
+    }
+
+    nav.toc {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 22px 0 28px;
+    }
+    @media (max-width: 640px) { nav.toc { grid-template-columns: 1fr; } }
+
+    .toc a {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 20px;
+      border-radius: 18px;
+      border: 1px solid var(--card-border);
+      background: var(--card);
+      color: var(--text);
+      text-decoration: none;
+      backdrop-filter: blur(12px);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .toc a:hover { transform: translateY(-2px); border-color: var(--accent); text-decoration: none; }
+    .toc strong { display: block; font-size: 1.02rem; }
+    .toc span { color: var(--faint); font-size: 0.82rem; }
+
+    article.card {
+      border-radius: var(--radius);
+      border: 1px solid var(--card-border);
+      background: var(--card);
+      backdrop-filter: blur(16px);
+      padding: 32px 32px 36px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+    @media (max-width: 640px) {
+      header.hero, article.card { padding: 24px 18px; }
+    }
+
+    h2 {
+      font-size: 1.55rem;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+    .section-kicker {
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    h3 {
+      margin-top: 26px;
+      margin-bottom: 8px;
+      font-size: 1.08rem;
+    }
+    p, li { color: var(--muted); }
+    p + p { margin-top: 12px; }
+    ul { margin: 10px 0 0 1.1rem; }
+    li { margin: 6px 0; }
+
+    .callout {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      border: 1px solid rgba(91, 140, 255, 0.28);
+      background: linear-gradient(135deg, rgba(91, 140, 255, 0.12), rgba(155, 107, 255, 0.08));
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--faint);
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--muted); }
+  </style>
 </head>
 <body>
-    <h1>TV Cast Air - Legal Information</h1>
-    
-    <h2>1. Privacy Policy</h2>
-    <p>TV Cast Air respects your privacy. The app requires local network access solely for discovering and connecting to Smart TVs and media receivers on your local Wi-Fi network. No personal video, photo, camera, or network traffic data is collected, stored, or transmitted to external servers.</p>
-    
-    <h2>2. Terms of Service</h2>
-    <p>By using TV Cast Air, you agree to our terms. TV Cast Air is provided as-is without warranties. Premium features offer auto-renewable subscriptions charged to your Apple ID account.</p>
+  <div class="wrap">
+    <header class="hero">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">📺</div>
+        <div>
+          <div class="brand-name">TV Cast Air</div>
+          <div class="brand-sub">Cast · Mirror · Control</div>
+        </div>
+      </div>
+      <h1>Privacy Policy &amp; Terms of Service</h1>
+      <p class="lede">How TV Cast Air handles your data on device, what local permissions are used for, and the terms that apply when you use the app — including subscriptions.</p>
+      <div class="meta">
+        <span class="chip">Last updated: August 20, 2026</span>
+        <span class="chip">On-device processing</span>
+        <span class="chip">No ad tracking</span>
+      </div>
+    </header>
 
-    <p>Contact Support: <a href="mailto:support@evolly.app">support@evolly.app</a></p>
+    <nav class="toc" aria-label="Document sections">
+      <a href="#privacy">
+        <div>
+          <strong>Privacy Policy</strong>
+          <span>What we collect — and what we don’t</span>
+        </div>
+        →
+      </a>
+      <a href="#terms">
+        <div>
+          <strong>Terms of Service</strong>
+          <span>Use of the app and subscriptions</span>
+        </div>
+        →
+      </a>
+    </nav>
+
+    <article class="card" id="privacy">
+      <div class="section-kicker">Legal</div>
+      <h2>Privacy Policy</h2>
+      <p>TV Cast Air (“the App”) is a local-network casting and screen-mirroring tool. This policy explains what information is involved when you use the App, and how it is handled.</p>
+
+      <h3>1. Information we do not collect</h3>
+      <p>We do not operate an account system, and we do not run our own analytics or advertising SDKs that profile you. In particular, we do not collect, store on our servers, or sell:</p>
+      <ul>
+        <li>Your name, email, or Apple ID</li>
+        <li>Photos, videos, camera frames, or microphone audio</li>
+        <li>The content of web pages you browse in the in-app browser</li>
+        <li>Cast sessions, TV names, or local network traffic payloads</li>
+      </ul>
+
+      <h3>2. Permissions used on your device</h3>
+      <p>The App may request system permissions so features can work on <em>your</em> device and LAN. These stay on-device unless you explicitly share something through the system (for example Apple’s purchase sheet):</p>
+      <ul>
+        <li><strong>Local Network</strong> — discover Smart TVs and receivers on the same Wi‑Fi and send media or control commands to them.</li>
+        <li><strong>Photo Library</strong> — let you pick photos or videos to cast. Media is read locally and streamed to the TV you choose; we do not upload your library.</li>
+        <li><strong>Camera / Microphone</strong> — optional live camera or audio capture for casting. Frames and audio are processed locally for the session.</li>
+        <li><strong>Local Network / multicast (Bonjour)</strong> — find compatible devices advertised on the LAN.</li>
+      </ul>
+
+      <h3>3. Purchases and Apple</h3>
+      <p>Premium features are sold through Apple In‑App Purchase. Apple processes payment, subscription status, and receipts. We receive entitlement status from StoreKit on the device; we do not receive your full payment card details.</p>
+
+      <h3>4. Third parties</h3>
+      <p>The App does not send your media or browsing content to our servers. System frameworks (StoreKit, ReplayKit, Photos, Network) are provided by Apple and subject to Apple’s policies.</p>
+
+      <h3>5. Children</h3>
+      <p>The App is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+      <h3>6. Changes</h3>
+      <p>We may update this policy when the App’s behavior changes. The “Last updated” date at the top of this page will change when we do.</p>
+
+      <div class="callout">
+        Questions about privacy? Email <a href="mailto:support@evolly.app">support@evolly.app</a>.
+      </div>
+    </article>
+
+    <article class="card" id="terms">
+      <div class="section-kicker">Legal</div>
+      <h2>Terms of Service</h2>
+      <p>By downloading or using TV Cast Air, you agree to these terms. If you do not agree, do not use the App.</p>
+
+      <h3>1. The service</h3>
+      <p>TV Cast Air lets you discover compatible TVs and receivers on your local network, cast photos, videos, audio, web video, and (where supported) mirror your screen. Availability depends on your devices, network, and TV firmware. We do not guarantee that every TV model will work.</p>
+
+      <h3>2. License</h3>
+      <p>We grant you a personal, non-exclusive, non-transferable license to use the App on Apple devices you own or control, as permitted by the App Store Terms. You may not reverse engineer, resell, or misuse the App to attack other devices or networks.</p>
+
+      <h3>3. Subscriptions and payments</h3>
+      <ul>
+        <li>Some features require a paid auto-renewable subscription or other In‑App Purchase.</li>
+        <li>Payment is charged to your Apple ID at confirmation of purchase.</li>
+        <li>Subscriptions renew automatically unless you turn off auto-renew at least 24 hours before the end of the current period.</li>
+        <li>Manage or cancel in iOS Settings → Apple ID → Subscriptions.</li>
+        <li>Any unused portion of a free trial, if offered, is forfeited when you purchase a subscription.</li>
+      </ul>
+
+      <h3>4. Disclaimer</h3>
+      <p>The App is provided “as is” without warranties of any kind, to the extent permitted by law. We are not responsible for TV compatibility, Wi‑Fi quality, or content you choose to cast (including copyrighted material you are not authorized to use).</p>
+
+      <h3>5. Limitation of liability</h3>
+      <p>To the maximum extent permitted by applicable law, we are not liable for indirect, incidental, or consequential damages arising from use of the App.</p>
+
+      <h3>6. Contact</h3>
+      <p>Support: <a href="mailto:support@evolly.app">support@evolly.app</a></p>
+    </article>
+
+    <footer>
+      <p>© 2026 TV Cast Air. All rights reserved.</p>
+      <p><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></p>
+    </footer>
+  </div>
 </body>
 </html>
